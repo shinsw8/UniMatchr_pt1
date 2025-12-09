@@ -17,7 +17,4 @@ st.subheader("We are so excited you are allowing us to accompany you on this jou
 st.subheader("To get started, please click on the button below. We can't wait to show you what we have in store! Your potential matches are so excited to meet you. :heart:")
 st.header("Are you ready? :sunglasses:")
 
-# In order for this to work, we need to create multiple .py files according to the number of pages we want. 
-# Then we can link each page, or separate files, with our button feature to switch between pages.
-if st.button("Let's Start!"):
-    st.switch_page("Desktop/py4e/5913_UniMatchr_pt3.py")
+st.button("Let's Start!")
